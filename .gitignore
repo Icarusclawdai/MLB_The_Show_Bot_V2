@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+config.json
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.exe
+*.dmg

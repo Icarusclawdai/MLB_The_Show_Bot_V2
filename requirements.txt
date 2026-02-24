@@ -1,0 +1,7 @@
+mss==9.0.1
+opencv-python==4.8.1.78
+numpy==1.24.3
+vgamepad==0.0.8
+PyQt5==5.15.9
+Pillow==10.0.0
+xinput==1.4.2
